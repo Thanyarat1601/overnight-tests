@@ -1,0 +1,35 @@
+{
+  "name": "doctorease-overnight-tests",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Overnight AI agent tests for Use Course modal feature",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:1": "playwright test test1-save-default",
+    "test:2": "playwright test test2-save-override",
+    "test:3": "playwright test test3-save-add",
+    "test:4": "playwright test test4-save-delete",
+    "test:5": "playwright test test5-out-of-stock",
+    "test:6": "playwright test test6-treatment-single-use",
+    "test:7": "playwright test test7-treatment-multi-use",
+    "test:8": "playwright test test8-treatment-multiple-items",
+    "test:9": "playwright test test9-treatment-insufficient",
+    "test:10": "playwright test test10-treatment-with-doctor",
+    "test:11": "playwright test test11-bill-created",
+    "test:12": "playwright test test12-payment-created",
+    "test:13": "playwright test test13-item-log-audit",
+    "test:14": "playwright test test14-lot-history",
+    "test:15": "playwright test test15-number-of-time-total",
+    "snapshot": "node helpers/snapshot.js backup",
+    "restore": "node helpers/snapshot.js restore",
+    "report": "node helpers/file-report.js"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.48.0",
+    "axios": "^1.7.7",
+    "dotenv": "^16.4.5",
+    "mongodb": "^6.10.0",
+    "nodemailer": "^6.10.1"
+  }
+}

@@ -1,0 +1,1 @@
+$html = Get-Content "debug-response.html" -Raw; $idx = $html.IndexOf("(1/1)"); if ($idx -lt 0) { $idx = $html.IndexOf("class=`"trace-class`""); }; if ($idx -ge 0) { $html.Substring($idx, [Math]::Min(2000, $html.Length - $idx)) -replace "<[^>]+>", " " -replace "\s+", " " }
